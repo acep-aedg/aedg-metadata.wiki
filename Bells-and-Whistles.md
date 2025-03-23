@@ -3,7 +3,7 @@
 I will be using `pytest` for unit testing, following the suggestions in the Scientific Python Guide's [Testing tutorial](https://learn.scientific-python.org/development/tutorials/test/). The section I added to `pyproject.toml` called `[tool.pytest.ini_options]` came from that guide.  To install testing:
 
 ``` shell
-% uv add --dev pytest
+% uv add --dev pytest  ## Note: later revised pyproject.toml. See wiki page on uv/pip
 % mkdir tests
 ```
 
