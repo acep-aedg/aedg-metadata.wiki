@@ -15,7 +15,7 @@ aedg-metadata/
 [Sphinx](https://www.sphinx-doc.org/en/master/) was installed and executed with: 
 
 ``` shell
-% uv add --dev sphinx myst-parser
+% uv add --dev sphinx myst-parser  ## Note: later revised pyproject.toml. See wiki page on uv/pip
 % sphinx-build docs/ docs/_build
 ```
 
@@ -26,8 +26,8 @@ This worked locally, and I was able to use a web browser to display the files in
 Jesse used a Makefile to trigger `sphinx-build` with `make html` so that was an obvious model to use. The directory structure of docs changed to accommodate a `source/` subdirectory.  New packages were also installed
 
 ``` shell
-% uv add --dev sphinx-autoapi
-% uv add --dev pydata-sphinx-theme
+% uv add --dev sphinx-autoapi  ## Note: later revised pyproject.toml. See wiki page on uv/pip
+% uv add --dev pydata-sphinx-theme  ## Note: later revised pyproject.toml. See wiki page on uv/pip
 ```
 
 There are additionally these adjustments for my code
